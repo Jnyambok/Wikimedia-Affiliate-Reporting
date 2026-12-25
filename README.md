@@ -2,6 +2,10 @@
 
 A small look at how consistently Wikimedia affiliates report: a Python pull from Meta-Wiki and a one-page dashboard (`index.html`).
 
+**[View the live dashboard](https://jnyambok.github.io/Wikimedia-Affiliate-Reporting/)**
+
+![Dashboard showing reporting by region, affiliate type and year](dashboard.png)
+
 ## Findings (data pulled 25 December 2026)
 
 - 97% of the 184 recognised affiliates are flagged up to date on reporting, and every region is at 93% or higher.
