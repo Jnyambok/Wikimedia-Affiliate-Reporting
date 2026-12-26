@@ -22,7 +22,7 @@ SOURCES = {
 
 
 def parse(lua, columns):
-    """One dict per record. Values stay as written; cleaning happens in dbt."""
+    """One dict per record. Values stay as written at the source."""
     rows = []
     for block in re.findall(r"^\t\{\n(.*?)^\t\},?", lua, re.M | re.S):
         found = dict(re.findall(r"^\t\t(\w+) = '((?:\\.|[^'\\\n])*)'", block, re.M))
